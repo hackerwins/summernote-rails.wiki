@@ -1,7 +1,5 @@
 Welcome to the summernote-rails wiki!
 
-# Summernote::Rails
-
 This gem was built to gemify the assets used in Summernote, the Super Simple WYSIWYG Editor on Bootstrap, for Ruby on Rails version >= 3.1.
 
 If you want to get the detailed information on how to use summernote editor, please click URL link to the website of Summernote.
