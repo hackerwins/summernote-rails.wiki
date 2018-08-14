@@ -1,4 +1,4 @@
-Welcome to the summernote-rails wiki!
+# Welcome to the summernote-rails wiki!
 
 This gem was built to gemify the assets used in Summernote, the Super Simple WYSIWYG Editor on Bootstrap, for Ruby on Rails version >= 3.1.
 
@@ -14,21 +14,25 @@ The version of summernote-rails is matched with that of summernote editor.
 
 Add the following gems to your application's Gemfile:
 
-    gem 'simple_form'
+```sh
+gem 'simple_form'
 
-    # You'll need to include the following dependencies of Summernote
-    gem 'bootstrap-sass'
-    gem "font-awesome-rails"
+# You'll need to include the following dependencies of Summernote
+gem 'bootstrap-sass'
+gem "font-awesome-rails"
 
-    # This is the right gem to use summernote editor in Rails projects.
-    gem 'summernote-rails'
+# This is the right gem to use summernote editor in Rails projects.
+gem 'summernote-rails'
 
-    # To solve the problems on the turbolinks
-    gem 'jquery-turbolinks'
+# To solve the problems on the turbolinks
+gem 'jquery-turbolinks'
+```
 
 And then execute:
 
-    $ bundle install
+```sh
+$ bundle install
+```
 
 ## Usage
 
@@ -37,17 +41,17 @@ First of all, the summernote editor works on Bootstrap and so it is assumed that
 
 In app/assets/stylesheets/application.css.scss,
 
-```
+```scss
 // Bootstrap 3
 @import "bootstrap";
 @import "font-awesome";
 @import "summernote";
-body {padding-top:3em;}
+body { padding-top:3em; }
 ```
 
 In app/assets/javascripts/application.js, you should add the following:
 
-```
+```js
 //= require jquery
 //= require jquery.turbolinks
 //= require jquery_ujs
@@ -62,7 +66,7 @@ For example, if you made a `Post` model using `scaffold generator` of Rails, you
 
 In that template file, you should add `summernote` class to the textarea input as the following:
 
-```
+```erb
 <%= simple_form_for(@post) do |f| %>
   <%= f.error_notification %>
 
@@ -81,7 +85,7 @@ In that template file, you should add `summernote` class to the textarea input a
 
 And then, in `post`-dedicated coffeescript file, app/assets/javascripts/posts.js.coffee, you should add the following:
 
-```
+```coffee
 $ ->
 
   # to set summernote object
